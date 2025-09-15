@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Jorge 👋
 
-<!--
-**Jorge0576/Jorge0576** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**CS grad** who loves building useful tools and data‑driven visuals.
+I’m currently looking for roles in **IT Services, Software Programming, Data Anayltics**.
 
-Here are some ideas to get you started:
+### What I like to build
+- Clean, reproducible projects with clear READMEs
+- Small web apps (JS/p5.js) and Python utilities
+- Practical analytics dashboards (Power BI + Python)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected Projects
+- **Budget Buddy** — simple budgeting web app (HTML/CSS/JS)
+- **Dynamic Atmospheres** — weather‑driven p5.js art
+- **NYC Taxi Trip Duration Analysis** — Power BI + DAX + ML features
+
+### Tech
+`Python` · `JavaScript` · `HTML/CSS` · `p5.js` · `Power BI` · `DAX` · `Git/GitHub`
+
+> I focus on clarity: Problem → Approach → How to Run → Results → Next Steps.
